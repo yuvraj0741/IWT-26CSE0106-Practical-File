@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chitkara Student Portal - UI/UX Design</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #1e293b; }
+    .topbar { background: #1e293b; color: #fff; padding: 14px 28px; display: flex; justify-content: space-between; align-items: center; }
+    .topbar a { color: #e2e8f0; text-decoration: none; margin-left: 18px; font-size: 14px; }
+    .wrap { max-width: 980px; margin: 22px auto; display: flex; gap: 20px; }
+    .card { background: #fff; padding: 18px; border-radius: 8px; border: 1px solid #cbd5e1; flex: 1; }
+    .alert-success { background: #dcfce7; border-left: 4px solid #16a34a; color: #166534; padding: 10px 14px; margin-bottom: 14px; font-size: 14px; }
+    .btn-primary { background: #b91c1c; color: #fff; border: none; padding: 9px 16px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    input, select { width: 100%; padding: 8px; margin: 6px 0 12px 0; border: 1px solid #94a3b8; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <strong>CHITKARA STUDENT PORTAL (2026)</strong>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Attendance (92%)</a>
+      <a href="#">Testpad Labs</a>
+      <a href="#">Helpdesk</a>
+    </nav>
+  </div>
+  <div class="wrap">
+    <div class="card">
+      <h3>Academic Summary</h3>
+      <div class="alert-success">Status: All CAT &amp; IWT Practical assignments are up to date.</div>
+      <p><strong>Program:</strong> B.E. Computer Science &amp; Engineering (1st Sem)</p>
+      <p><strong>Current Course:</strong> Introduction to Web Technologies (26CSE0106)</p>
+      <button class="btn-primary">Download Admit Card</button>
+    </div>
+    <div class="card">
+      <h3>Quick Mentor Query Form</h3>
+      <form>
+        <label for="sub-select">Select Subject:</label>
+        <select id="sub-select"><option>26CSE0106 - Web Technologies</option><option>26CSE0105 - C Programming</option></select>
+        <label for="query-desc">Query Description:</label>
+        <input type="text" id="query-desc" value="Requesting review for Practical File Experiments 1-10">
+        <button type="submit" class="btn-primary">Submit Query</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

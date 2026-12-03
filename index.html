@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete Practical File for Introduction to Web Technologies (26CSE0106) - Yuvraj Chhabra, Chitkara University.">
+  <title>IWT (26CSE0106) Practical File | Yuvraj Chhabra</title>
+  <style>
+    :root {
+      --primary: #b91c1c;
+      --dark: #0f172a;
+      --slate: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.55;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #991b1b 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.4rem, 3vw, 2.1rem);
+    }
+    header p {
+      margin: 0.25rem 0;
+      color: #e2e8f0;
+      font-size: 0.95rem;
+    }
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+    .pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    main {
+      max-width: 1120px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+    }
+    .exp-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      margin-bottom: 0.55rem;
+    }
+    .card p {
+      margin: 0 0 1rem;
+      font-size: 0.92rem;
+      color: var(--slate);
+    }
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--dark);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.5rem 0.9rem;
+      border-radius: 6px;
+      text-align: center;
+      transition: background 0.2s ease;
+    }
+    .card a:hover {
+      background: var(--primary);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 1.5rem 1rem 2.5rem;
+      border-top: 1px solid var(--border);
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Introduction to Web Technologies (26CSE0106)</h1>
+    <p>Complete Practical File &mdash; B.E. Computer Science &amp; Engineering (1st Semester)</p>
+    <div class="meta-pills">
+      <span class="pill">Student: Yuvraj Chhabra</span>
+      <span class="pill">Roll No.: 2610990741</span>
+      <span class="pill">Group: G-13</span>
+      <span class="pill">Faculty: Dr. Aman Kumar</span>
+      <span class="pill">Chitkara University, Punjab</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="grid" aria-label="Practical Experiments">
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 01</span>
+          <p>Client-Server Architecture &amp; HTTP Request/Response observation using Browser DevTools.</p>
+        </div>
+        <a href="Experiment-01/index.html">Open Experiment 01</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 02</span>
+          <p>Personal profile HTML5 webpage demonstrating structure, headings, formatting, comments, and hyperlinks.</p>
+        </div>
+        <a href="Experiment-02/index.html">Open Experiment 02</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 03</span>
+          <p>Department webpage built with semantic HTML5 elements (&lt;header&gt;, &lt;nav&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt;).</p>
+        </div>
+        <a href="Experiment-03/index.html">Open Experiment 03</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 04</span>
+          <p>Course information webpage featuring ordered, unordered, and nested lists, tables, and navigation links.</p>
+        </div>
+        <a href="Experiment-04/index.html">Open Experiment 04</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 05</span>
+          <p>College event multimedia webpage incorporating images, HTML5 audio, and video elements.</p>
+        </div>
+        <a href="Experiment-05/index.html">Open Experiment 05</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 06</span>
+          <p>Online student registration form with text, password, radio, checkbox, select, textarea, and button controls.</p>
+        </div>
+        <a href="Experiment-06/index.html">Open Experiment 06</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 07</span>
+          <p>Student registration form enhanced with HTML5 constraint validation (required, pattern, min, max, email).</p>
+        </div>
+        <a href="Experiment-07/index.html">Open Experiment 07</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 08</span>
+          <p>Online college course webpage using SEO meta tags, favicon, semantic elements, and heading hierarchy.</p>
+        </div>
+        <a href="Experiment-08/index.html">Open Experiment 08</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 09</span>
+          <p>Student portal webpage applying UI/UX principles with organized navigation, cards, forms, and alerts.</p>
+        </div>
+        <a href="Experiment-09/index.html">Open Experiment 09</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 10</span>
+          <p>WCAG-compliant accessible student portal with skip links, alt text, fieldsets, accesskeys, and ARIA roles.</p>
+        </div>
+        <a href="Experiment-10/index.html">Open Experiment 10</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 11</span>
+          <p>Inline, internal, and external CSS3 styling methods demonstrating selectors, units, and typography.</p>
+        </div>
+        <a href="Experiment-11/index.html">Open Experiment 11</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 12</span>
+          <p>Student profile webpage demonstrating element, class, ID, attribute, and combined selectors with specificity.</p>
+        </div>
+        <a href="Experiment-12/index.html">Open Experiment 12</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 13</span>
+          <p>Product and service card layout showcasing margins, padding, borders, and box-sizing: border-box.</p>
+        </div>
+        <a href="Experiment-13/index.html">Open Experiment 13</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 14</span>
+          <p>Responsive Square One campus cafe menu built with CSS Flexbox alignment, wrapping, and spacing.</p>
+        </div>
+        <a href="Experiment-14/index.html">Open Experiment 14</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 15</span>
+          <p>Responsive news portal adapting across mobile, tablet, and desktop via vw/vh, rem, and media queries.</p>
+        </div>
+        <a href="Experiment-15/index.html">Open Experiment 15</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 16</span>
+          <p>University circulars page using CSS pseudo-classes (:hover, :focus, :nth-child) and pseudo-elements (::before, ::after).</p>
+        </div>
+        <a href="Experiment-16/index.html">Open Experiment 16</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 17</span>
+          <p>Interactive UI showcase applying CSS3 transforms (scale, rotate, translate), transitions, and @keyframes.</p>
+        </div>
+        <a href="Experiment-17/index.html">Open Experiment 17</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 18</span>
+          <p>Responsive webpage layout built with Bootstrap 5 12-column Grid System and utility classes.</p>
+        </div>
+        <a href="Experiment-18/index.html">Open Experiment 18</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 19</span>
+          <p>Chitkara U-Portal interface with Bootstrap responsive navbar, cards, forms, buttons, and grid layout.</p>
+        </div>
+        <a href="Experiment-19/index.html">Open Experiment 19</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 20</span>
+          <p>Browser DevTools debugging and W3C HTML5/CSS3 validation audit report and fixed webpage.</p>
+        </div>
+        <a href="Experiment-20/index.html">Open Experiment 20</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 21</span>
+          <p>Cross-browser compatibility testing and asset/CSS/media performance optimization summary.</p>
+        </div>
+        <a href="Experiment-21/index.html">Open Experiment 21</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 22</span>
+          <p>Static website deployment workflow and HTTPS configuration using Git and GitHub Pages.</p>
+        </div>
+        <a href="Experiment-22/index.html">Open Experiment 22</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 23</span>
+          <p>Post-deployment production maintenance log covering content updates, broken link audits, and Lighthouse checks.</p>
+        </div>
+        <a href="Experiment-23/index.html">Open Experiment 23</a>
+      </article>
+      <article class="card">
+        <div>
+          <span class="exp-badge">Experiment 24</span>
+          <p>Mini Project: Chitkara CSE Innovation &amp; Event Hub integrating HTML5, CSS3, Bootstrap 5, and accessibility.</p>
+        </div>
+        <a href="Experiment-24/index.html">Open Experiment 24</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Department of Computer Science &amp; Engineering &bull; Chitkara University, Rajpura Campus, Punjab
+  </footer>
+</body>
+</html>

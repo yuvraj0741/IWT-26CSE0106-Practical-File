@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 1: Client-Server Architecture &amp; HTTP Inspection</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f8fafc; color: #1e293b; }
+    .box { background: #ffffff; border: 1px solid #cbd5e1; padding: 16px; border-radius: 6px; margin-bottom: 14px; }
+    h1 { color: #b91c1c; font-size: 20px; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+    th, td { border: 1px solid #cbd5e1; padding: 7px 10px; text-align: left; }
+    th { background: #f1f5f9; }
+    .devtools { background: #1e1e1e; color: #d4d4d4; font-family: Consolas, monospace; padding: 12px; border-radius: 6px; font-size: 12px; }
+    .ok { color: #4ade80; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Client-Server Architecture &amp; HTTP Request/Response Observation</h1>
+    <p><strong>Client-Server Model:</strong> The <em>Client</em> (Web Browser) initiates an HTTP request over TCP/IP to a <em>Web Server</em>. The server processes the request, locates the requested resource (HTML, CSS, JS), and returns an HTTP response with status code, headers, and body.</p>
+    <table>
+      <tr><th>Component</th><th>Role in Web Communication</th><th>Example</th></tr>
+      <tr><td>Client (User-Agent)</td><td>Sends HTTP Request &amp; renders DOM</td><td>Google Chrome / Edge (F12 DevTools)</td></tr>
+      <tr><td>HTTP Request</td><td>Method + URI + Headers + Optional Body</td><td>GET /index.html HTTP/1.1</td></tr>
+      <tr><td>Web Server</td><td>Processes request &amp; sends response</td><td>Apache / Nginx / Live Server</td></tr>
+      <tr><td>HTTP Response</td><td>Status Line + Response Headers + Body</td><td>HTTP/1.1 200 OK (text/html)</td></tr>
+    </table>
+  </div>
+  <div class="devtools">
+    <div style="color:#9cdcfe; margin-bottom:6px;">[Chrome DevTools &rarr; Network Inspector &rarr; Headers &amp; Status]</div>
+    <div>General &rarr; Request URL: http://127.0.0.1:5500/exp1_http_client_server.html | Method: GET | Status: <span class="ok">200 OK</span></div>
+    <div>Response Headers &rarr; Content-Type: text/html; charset=UTF-8 | Server: LiveServer/1.0 | Cache-Control: no-cache</div>
+    <div>Request Headers &rarr; Host: 127.0.0.1:5500 | Accept: text/html,application/xhtml+xml | Connection: keep-alive</div>
+  </div>
+</body>
+</html>

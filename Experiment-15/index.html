@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Daily Tech Chronicle - Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Georgia, serif; margin: 0; font-size: 16px; background: #f8fafc; color: #0f172a; }
+    header { background: #0f172a; color: #fff; padding: 2vh 4vw; text-align: center; }
+    header h1 { font-size: 2rem; margin: 0; }
+    .grid { display: flex; gap: 2vw; padding: 2.5vh 4vw; }
+    .lead { flex: 2; background: #fff; padding: 1.2rem; border: 1px solid #cbd5e1; }
+    .lead img { width: 100%; height: 220px; }
+    .sidebar { flex: 1; background: #fff; padding: 1.2rem; border: 1px solid #cbd5e1; }
+    /* Tablet Breakpoint (max-width: 900px) */
+    @media (max-width: 900px) {
+      .grid { flex-direction: column; }
+      header h1 { font-size: 1.6rem; }
+    }
+    /* Mobile Breakpoint (max-width: 600px) */
+    @media (max-width: 600px) {
+      body { font-size: 14px; }
+      .lead, .sidebar { padding: 0.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>THE DAILY TECH CHRONICLE</h1>
+    <p style="margin:4px 0 0; font-size:0.9rem;">Responsive Edition | Desktop (&gt;900px), Tablet (&le;900px), Mobile (&le;600px)</p>
+  </header>
+  <div class="grid">
+    <article class="lead">
+      <img src="news_hero.png" alt="Global Tech Summit">
+      <h2 style="margin:10px 0 6px;">Web Standards 2026: Fluid Layouts &amp; Viewport Units</h2>
+      <p>Modern news portals leverage CSS media queries, relative <code>rem</code> typography, and <code>vw/vh</code> spacing to ensure seamless readability across smartphones, tablets, and widescreen monitors.</p>
+    </article>
+    <aside class="sidebar">
+      <h3 style="margin-top:0; border-bottom:2px solid #dc2626; padding-bottom:4px;">Trending Headlines</h3>
+      <ul style="padding-left:18px; line-height:1.7;">
+        <li>Chitkara CSE Students Launch Open-Source Web Portal</li>
+        <li>HTML5 Accessibility Adoption Reaches Record High</li>
+        <li>CSS Grid &amp; Flexbox Best Practices for 2026</li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>

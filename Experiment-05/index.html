@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TechFest 2026 - College Event Multimedia Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 22px; background: #f8fafc; color: #0f172a; }
+    .container { max-width: 920px; margin: auto; background: #fff; padding: 20px; border: 1px solid #cbd5e1; }
+    figure { margin: 0 0 16px 0; text-align: center; }
+    figcaption { font-size: 13px; color: #475569; margin-top: 6px; }
+    .media-grid { display: flex; gap: 20px; align-items: flex-start; }
+    .media-box { flex: 1; background: #f1f5f9; padding: 14px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Chitkara University TechFest 2026</h1>
+    <figure>
+      <img src="event_banner.png" alt="TechFest 2026 Banner" width="860" height="250">
+      <figcaption>Fig 1: Annual Inter-Department Technical Festival at Chitkara University Campus</figcaption>
+    </figure>
+    <div class="media-grid">
+      <div class="media-box">
+        <h3>Official Event Theme Audio</h3>
+        <p>Listen to the TechFest 2026 opening anthem:</p>
+        <audio controls preload="metadata" style="width:100%;">
+          <source src="techfest_anthem.mp3" type="audio/mpeg">
+          Your browser does not support the HTML5 audio element.
+        </audio>
+      </div>
+      <div class="media-box">
+        <h3>Event Promo Video Teaser</h3>
+        <video controls width="100%" height="180" poster="video_poster.png" preload="none">
+          <source src="techfest_teaser.mp4" type="video/mp4">
+          Your browser does not support the HTML5 video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

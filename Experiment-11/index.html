@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inline, Internal &amp; External CSS Demonstration</title>
+  <!-- External Stylesheet Link -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Internal CSS Block -->
+  <style>
+    body { font-family: 'Georgia', serif; background-color: #f8fafc; margin: 24px; color: #1e293b; }
+    .internal-card { background-color: #ffffff; border-left: 5px solid #2563eb; padding: 1.2rem; margin-bottom: 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    .typo-sample { font-size: 1.05em; letter-spacing: 0.5px; line-height: 1.7; text-transform: capitalize; text-decoration: underline dotted #2563eb; }
+  </style>
+</head>
+<body>
+  <!-- Inline CSS Example -->
+  <h1 style="color: #b91c1c; text-align: center; text-transform: uppercase; letter-spacing: 1.5px; border-bottom: 2px solid #b91c1c; padding-bottom: 8px;">
+    CSS3 Styling Methods &amp; Typography Showcase
+  </h1>
+  <div class="internal-card">
+    <h2>1. Internal CSS &amp; Relative Units (rem / em)</h2>
+    <p class="typo-sample">This paragraph demonstrates Georgia serif typography, letter spacing, line height, and dotted underline decoration styled via internal CSS.</p>
+  </div>
+  <div style="background-color: #fef2f2; border: 1px solid #fca5a5; padding: 14px; border-radius: 6px;">
+    <h3 style="color: #991b1b; margin-top: 0;">2. Inline CSS Override</h3>
+    <p style="color: rgb(55, 65, 81); font-style: italic; margin-bottom: 0;">Inline styles apply directly to individual HTML elements using the style attribute with highest local priority.</p>
+  </div>
+</body>
+</html>

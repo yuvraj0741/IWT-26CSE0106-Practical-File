@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Selectors, Specificity &amp; Inheritance</title>
+  <style>
+    /* Inheritance from body */
+    body { font-family: Arial, sans-serif; color: #1e293b; background: #f1f5f9; margin: 24px; }
+    /* Element selector (Specificity: 0,0,1) */
+    p { color: #475569; margin: 6px 0; }
+    /* Class selector (Specificity: 0,1,0) */
+    .highlight-role { color: #0369a1; font-weight: bold; }
+    /* ID selector (Specificity: 1,0,0) - overrides class & element */
+    #student-banner { background: #1e293b; color: #ffffff; padding: 16px; border-radius: 6px; }
+    /* Attribute selector */
+    a[target="_blank"] { color: #b91c1c; font-weight: bold; text-decoration: none; }
+    /* Combined descendant & child selectors */
+    .profile-card > h3 { border-bottom: 2px solid #cbd5e1; padding-bottom: 4px; }
+    .profile-card ul li { margin-bottom: 5px; }
+  </style>
+</head>
+<body>
+  <div id="student-banner">
+    <h1 style="margin:0; font-size:22px;">Student Academic Profile - CSE Batch 2026</h1>
+    <p class="highlight-role" style="color:#38bdf8;">B.E. Computer Science &amp; Engineering | Chitkara University</p>
+  </div>
+  <div class="profile-card" style="background:#fff; padding:18px; margin-top:16px; border:1px solid #cbd5e1;">
+    <h3>Academic &amp; Technical Skills (Combined &amp; Inherited Styles)</h3>
+    <p class="highlight-role">Class selector overrides element selector specificity (0,1,0 &gt; 0,0,1).</p>
+    <ul>
+      <li>Programming Languages: C, HTML5, CSS3, JavaScript</li>
+      <li>Environment: Visual Studio Code &amp; Ubuntu Linux Terminal</li>
+      <li>Portfolio Link: <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Student Profile (Attribute Selector)</a></li>
+    </ul>
+  </div>
+</body>
+</html>

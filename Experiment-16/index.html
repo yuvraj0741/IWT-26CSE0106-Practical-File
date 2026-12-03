@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Pseudo-Classes &amp; Pseudo-Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f8fafc; margin: 28px; color: #1e293b; }
+    h1::before { content: "\2605 "; color: #eab308; }
+    h1::after { content: " [CSS3 Demo]"; font-size: 14px; color: #64748b; }
+    .lead::first-letter { font-size: 28px; font-weight: bold; color: #b91c1c; }
+    .badge-new::after {
+      content: "NEW";
+      background: #dc2626;
+      color: #fff;
+      font-size: 11px;
+      padding: 2px 6px;
+      border-radius: 3px;
+      margin-left: 8px;
+    }
+    table { width: 100%; border-collapse: collapse; margin-top: 14px; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 9px 12px; text-align: left; }
+    tr:nth-child(even) { background-color: #f1f5f9; }
+    tr:hover, tr:focus { background-color: #dbeafe; outline: 2px solid #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>University Circulars &amp; Announcements</h1>
+  <p class="lead">Pseudo-elements allow developers to style specific parts of an element and inject decorative badges via ::before and ::after without altering HTML markup.</p>
+  <table>
+    <tr><th>Notice Title</th><th>Category</th></tr>
+    <tr tabindex="0"><td class="badge-new">End-Term IWT Practical File Submission</td><td>Academics</td></tr>
+    <tr tabindex="0"><td>Annual Coding Hackathon Registration</td><td>Events</td></tr>
+    <tr tabindex="0"><td class="badge-new">Updated Lab Schedule for CSE Batch 2026</td><td>Timetable</td></tr>
+    <tr tabindex="0"><td>Library Digital Portal Maintenance</td><td>Notice</td></tr>
+  </table>
+</body>
+</html>

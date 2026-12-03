@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Cafe Food Menu - CSS Flexbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #fffbeb; margin: 0; padding: 20px; }
+    header { text-align: center; margin-bottom: 18px; }
+    .menu-flex {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 16px;
+      max-width: 1080px;
+      margin: auto;
+    }
+    .dish-card {
+      flex: 1 1 230px;
+      background: #ffffff;
+      border: 1px solid #fcd34d;
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .dish-card img { width: 100%; height: 135px; border-radius: 5px; }
+    .tag { background: #16a34a; color: #fff; font-size: 11px; padding: 2px 7px; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="color:#92400e; margin:0;">Square One Campus Cafe - Flexbox Food Menu</h1>
+    <p style="color:#78350f; margin:4px 0;">Built with flex-wrap, justify-content: space-between &amp; flex-grow</p>
+  </header>
+  <div class="menu-flex">
+    <div class="dish-card">
+      <img src="food_pizza.png" alt="Margherita Pizza">
+      <h4>Margherita Cheese Burst <span class="tag">VEG</span></h4>
+      <p style="font-size:13px; color:#4b5563;">Fresh mozzarella, basil, and tangy tomato puree.</p>
+      <strong>&#8377; 249</strong>
+    </div>
+    <div class="dish-card">
+      <img src="food_pasta.png" alt="Pesto Penne">
+      <h4>Pesto Penne Alfredo <span class="tag">VEG</span></h4>
+      <p style="font-size:13px; color:#4b5563;">Creamy basil pesto sauce with roasted garlic.</p>
+      <strong>&#8377; 219</strong>
+    </div>
+    <div class="dish-card">
+      <img src="food_burger.png" alt="Paneer Burger">
+      <h4>Crispy Paneer Supreme <span class="tag">VEG</span></h4>
+      <p style="font-size:13px; color:#4b5563;">Spiced cottage cheese patty in toasted brioche.</p>
+      <strong>&#8377; 169</strong>
+    </div>
+    <div class="dish-card">
+      <img src="food_shake.png" alt="Chocolate Shake">
+      <h4>Belgian Chocolate Shake <span class="tag">COLD</span></h4>
+      <p style="font-size:13px; color:#4b5563;">Thick chilled cocoa shake topped with cream.</p>
+      <strong>&#8377; 149</strong>
+    </div>
+  </div>
+</body>
+</html>

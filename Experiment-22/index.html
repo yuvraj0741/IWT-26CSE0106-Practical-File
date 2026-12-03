@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Pages Static Website Deployment</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f6f8fa; color: #24292f; }
+    .gh-card { max-width: 880px; margin: auto; background: #ffffff; border: 1px solid #d0d7de; border-radius: 6px; padding: 20px; }
+    .badge-live { background: #1a7f37; color: #fff; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; }
+    pre { background: #161b22; color: #e6edf3; padding: 12px; border-radius: 6px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="gh-card">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h1 style="margin:0; font-size:20px;">Repository: cse-batch2026 / chitkara-iwt-portal</h1>
+      <span class="badge-live">&#10003; GitHub Pages Active (HTTPS)</span>
+    </div>
+    <p><strong>Live Deployed URL:</strong> <code>https://cse-batch2026.github.io/chitkara-iwt-portal/</code></p>
+    <h3>Deployment Configuration &amp; Git Workflow</h3>
+    <pre>git init
+git add index.html css/style.css assets/
+git commit -m "Deploy optimized static IWT portal to GitHub Pages"
+git branch -M main
+git remote add origin https://github.com/cse-batch2026/chitkara-iwt-portal.git
+git push -u origin main
+# Configured Settings -&gt; Pages -&gt; Source: Deploy from branch (main / root)</pre>
+  </div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Debugged &amp; Validated College Webpage</title>
+  <style>
+    /* Fixed missing semicolons, invalid color hex, and broken flex alignment */
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 22px; background: #f8fafc; color: #1e293b; }
+    .nav-bar { display: flex; justify-content: space-between; align-items: center; background: #1e293b; padding: 12px 18px; }
+    .nav-bar a { color: #ffffff; text-decoration: none; margin-left: 14px; }
+    .audit-table { width: 100%; border-collapse: collapse; margin-top: 16px; background: #fff; }
+    .audit-table th, .audit-table td { border: 1px solid #cbd5e1; padding: 8px 12px; text-align: left; }
+    .pass { color: #15803d; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header class="nav-bar">
+    <strong style="color:#fff;">Chitkara University - Validated Portal</strong>
+    <nav>
+      <!-- Corrected broken href paths -->
+      <a href="#audit">DevTools Audit</a>
+      <a href="https://validator.w3.org" target="_blank" rel="noopener noreferrer">W3C HTML Validator</a>
+    </nav>
+  </header>
+  <main id="audit">
+    <h2>Browser DevTools Debugging &amp; W3C Validation Report</h2>
+    <table class="audit-table">
+      <tr><th>Issue Found in DevTools</th><th>Root Cause</th><th>Resolution &amp; Status</th></tr>
+      <tr><td>Header items overlapping</td><td>Missing <code>display: flex</code> &amp; <code>align-items</code></td><td class="pass">Fixed (Aligned)</td></tr>
+      <tr><td>Broken Admissions link</td><td>Typo in <code>href="admissons.htm"</code></td><td class="pass">Fixed (Valid URL)</td></tr>
+      <tr><td>CSS Parse Error on line 14</td><td>Missing semicolon after <code>background</code></td><td class="pass">W3C CSS Valid (0 Errors)</td></tr>
+      <tr><td>Unclosed &lt;div&gt; &amp; missing alt</td><td>Structural HTML5 tag mismatch</td><td class="pass">W3C HTML5 Valid (0 Errors)</td></tr>
+    </table>
+  </main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Student Portal - WCAG Compliant</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #ffffff; color: #111827; line-height: 1.6; }
+    .skip-link { background: #1d4ed8; color: #fff; padding: 6px 14px; display: inline-block; font-size: 13px; text-decoration: none; }
+    header { background: #111827; color: #ffffff; padding: 16px 26px; display: flex; align-items: center; gap: 16px; }
+    nav a { color: #f9fafb; margin-right: 18px; font-weight: bold; text-decoration: underline; }
+    a:focus, input:focus, button:focus { outline: 3px solid #f59e0b; outline-offset: 2px; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 20px; }
+    fieldset { border: 2px solid #374151; padding: 16px; border-radius: 6px; margin-top: 14px; }
+    legend { font-weight: bold; padding: 0 8px; }
+    input { padding: 7px; border: 1px solid #374151; width: 260px; }
+    button { background: #1d4ed8; color: #fff; border: none; padding: 9px 18px; font-weight: bold; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip directly to main content (Keyboard Shortcut)</a>
+  <header role="banner">
+    <img src="logo.png" alt="Chitkara University Official Emblem" width="120" height="40" style="background:#fff; padding:4px;">
+    <div>
+      <h1 style="margin:0; font-size:20px;">Accessible Student Portal</h1>
+      <nav aria-label="Primary Portal Navigation">
+        <a href="#courses" accesskey="c">Courses (Alt+C)</a>
+        <a href="#support" accesskey="s">Accessibility Support (Alt+S)</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" role="main">
+    <section id="courses" aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Enrolled Accessible Course</h2>
+      <p><strong>26CSE0106:</strong> Introduction to Web Technologies (WCAG 2.1 AA Compliant Lab Track)</p>
+    </section>
+    <section id="support" aria-labelledby="form-heading">
+      <h2 id="form-heading">Accessible Academic Assistance Request</h2>
+      <form aria-describedby="form-help">
+        <p id="form-help">All fields marked with an asterisk (*) are required for screen-reader verification.</p>
+        <fieldset>
+          <legend>Student Identification Details</legend>
+          <p><label for="acc-name">Student Full Name *:</label><br><input type="text" id="acc-name" name="acc-name" value="Aarav Sharma" required aria-required="true"></p>
+          <p><label for="acc-id">University Roll Number *:</label><br><input type="text" id="acc-id" name="acc-id" value="2610990101" required aria-required="true"></p>
+          <button type="submit">Submit Accessible Request</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

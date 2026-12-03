@@ -1,0 +1,8 @@
+*.docx
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.venv/
+extract_*.py
+inspect_*.py

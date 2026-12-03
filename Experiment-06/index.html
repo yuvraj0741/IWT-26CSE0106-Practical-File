@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Student Registration Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f1f5f9; padding: 20px; }
+    form { max-width: 680px; margin: auto; background: #fff; padding: 22px; border: 1px solid #cbd5e1; border-radius: 6px; }
+    h2 { color: #b91c1c; margin-top: 0; border-bottom: 2px solid #b91c1c; padding-bottom: 6px; }
+    .row { margin-bottom: 12px; }
+    .field-lbl { display: inline-block; width: 165px; font-weight: bold; font-size: 14px; }
+    input[type="text"], input[type="password"], select, textarea { width: 65%; padding: 6px; border: 1px solid #94a3b8; border-radius: 4px; }
+    .btn { padding: 8px 18px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; }
+    .submit-btn { background: #b91c1c; color: #fff; }
+    .reset-btn { background: #64748b; color: #fff; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <form action="#" method="post">
+    <h2>Chitkara University - Student Registration Portal</h2>
+    <div class="row">
+      <label class="field-lbl" for="sname">Full Name:</label>
+      <input type="text" id="sname" name="sname" placeholder="Enter student full name">
+    </div>
+    <div class="row">
+      <label class="field-lbl" for="roll">University Roll No.:</label>
+      <input type="text" id="roll" name="roll" placeholder="e.g., 2610990101">
+    </div>
+    <div class="row">
+      <label class="field-lbl" for="pwd">Portal Password:</label>
+      <input type="password" id="pwd" name="pwd" placeholder="Create portal password">
+    </div>
+    <div class="row">
+      <span class="field-lbl">Gender:</span>
+      <label for="g-male"><input type="radio" id="g-male" name="gender" value="Male" checked> Male</label>
+      <label for="g-female"><input type="radio" id="g-female" name="gender" value="Female"> Female</label>
+      <label for="g-other"><input type="radio" id="g-other" name="gender" value="Other"> Other</label>
+    </div>
+    <div class="row">
+      <label class="field-lbl" for="branch">Program / Branch:</label>
+      <select id="branch" name="branch">
+        <option value="CSE">B.E. Computer Science &amp; Engineering</option>
+        <option value="AI">B.E. CSE (Artificial Intelligence)</option>
+        <option value="ECE">B.E. Electronics &amp; Communication</option>
+      </select>
+    </div>
+    <div class="row">
+      <span class="field-lbl">Technical Clubs:</span>
+      <label for="c-web"><input type="checkbox" id="c-web" name="club" value="Web" checked> Web Dev Club</label>
+      <label for="c-code"><input type="checkbox" id="c-code" name="club" value="Coding"> Competitive Coding</label>
+      <label for="c-robo"><input type="checkbox" id="c-robo" name="club" value="Robotics"> Robotics</label>
+    </div>
+    <div class="row">
+      <label class="field-lbl" for="addr">Hostel / Address:</label>
+      <textarea id="addr" name="addr" rows="3" placeholder="Enter campus hostel or permanent address"></textarea>
+    </div>
+    <div class="row" style="padding-left:169px;">
+      <button type="submit" class="btn submit-btn">Register Student</button>
+      <button type="reset" class="btn reset-btn">Clear Form</button>
+    </div>
+  </form>
+</body>
+</html>
