@@ -1,5 +1,6 @@
 # Introduction to Web Technologies (`26CSE0106`) — Complete Practical File
 
+- **Live Website (GitHub Pages):** https://yuvraj0741.github.io/IWT-26CSE0106-Practical-File/
 - **Course:** Introduction to Web Technologies (`26CSE0106`)
 - **Student:** Yuvraj Chhabra | **Roll No.:** `2610990741` | **Group:** `G-13` | B.E. CSE (1st Semester)
 - **University:** Chitkara University, Rajpura Campus, Punjab
