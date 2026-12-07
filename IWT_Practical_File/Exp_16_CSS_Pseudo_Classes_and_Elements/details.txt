@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 16 - CSS Pseudo-Classes & Pseudo-Elements Showcase
+Aim / Objective           : Develop a webpage using CSS pseudo-classes (:hover, :focus, :nth-child) and pseudo-elements (::before, ::after, ::first-letter) to insert decorative and functional content without modifying HTML.
+Technologies / Tools Used : HTML5, CSS3 Pseudo-Classes (:hover, :focus, :nth-child) & Pseudo-Elements (::before, ::after, ::first-letter)
+Source File(s) in Folder  : index.html
+Description / Output      : Uses ::before, ::after, and ::first-letter to inject star icons, demo labels, drop-cap styling, and NEW badges without modifying HTML, paired with zebra-striped and keyboard-focusable table rows.

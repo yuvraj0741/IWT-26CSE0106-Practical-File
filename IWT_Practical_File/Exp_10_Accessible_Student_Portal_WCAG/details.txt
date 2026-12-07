@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 10 - WCAG-Compliant Accessible Student Portal
+Aim / Objective           : Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and ARIA accessibility features.
+Technologies / Tools Used : HTML5 Accessibility, ARIA Roles & Attributes, Skip Links, Accesskeys, Fieldset/Legend, CSS3 Focus Indicators
+Source File(s) in Folder  : index.html, logo.png
+Description / Output      : Improves portal accessibility with a keyboard skip-to-content link, high-contrast focus outlines, alt-text emblem image, ARIA landmarks/labels, accesskey shortcuts, and grouped form fieldsets.

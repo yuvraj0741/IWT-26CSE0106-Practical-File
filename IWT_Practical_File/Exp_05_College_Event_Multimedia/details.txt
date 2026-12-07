@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 05 - College Event Multimedia Webpage
+Aim / Objective           : Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+Technologies / Tools Used : HTML5 (<figure>, <figcaption>, <img>, <audio>, <video>), CSS3 Flexbox
+Source File(s) in Folder  : event_banner.png, index.html, techfest_anthem.mp3, techfest_teaser.mp4, video_poster.png
+Description / Output      : Showcases the TechFest 2026 event banner image with figure caption, an HTML5 audio player for the opening anthem, and an HTML5 video player with poster image and controls.

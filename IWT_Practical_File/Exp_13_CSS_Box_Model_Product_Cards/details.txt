@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 13 - CSS Box Model & Product Card Layout
+Aim / Objective           : Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+Technologies / Tools Used : HTML5, CSS3 (box-sizing: border-box, margin, padding, border, shadow, Flexbox)
+Source File(s) in Folder  : campus_hero.png, index.html, product_laptop.png
+Description / Output      : Renders two 320px product/service cards demonstrating predictable rendered dimensions with box-sizing: border-box, consistent padding, borders, rounded corners, product images, and CTA buttons.

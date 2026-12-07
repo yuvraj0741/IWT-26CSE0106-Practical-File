@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 07 - Student Registration Form with HTML5 Validation
+Aim / Objective           : Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+Technologies / Tools Used : HTML5 Constraint Validation (required, pattern, min, max, minlength, maxlength, email, tel), CSS3 (:valid, :invalid)
+Source File(s) in Folder  : index.html
+Description / Output      : Enhances the student registration form with native HTML5 validation attributes and live CSS :valid/:invalid left-border indicators for name, 10-digit roll number, university email, age, phone, and password.

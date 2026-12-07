@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 14 - Responsive Campus Cafe Food Menu using Flexbox
+Aim / Objective           : Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+Technologies / Tools Used : HTML5, CSS3 Flexbox (flex-direction, flex-wrap, justify-content, align-items, flex-grow)
+Source File(s) in Folder  : food_burger.png, food_pasta.png, food_pizza.png, food_shake.png, index.html
+Description / Output      : Builds a responsive Square One Campus Cafe food catalogue with 4 wrapping dish cards (pizza, pasta, burger, shake), VEG/COLD badges, and uniform vertical alignment via nested flex containers.

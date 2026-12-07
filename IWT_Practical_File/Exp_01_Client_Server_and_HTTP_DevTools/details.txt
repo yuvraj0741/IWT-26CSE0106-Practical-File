@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 01 - Client-Server Architecture & HTTP Inspection
+Aim / Objective           : Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+Technologies / Tools Used : HTML5, CSS3, Chrome/Edge Developer Tools (Network Inspector), Live Server
+Source File(s) in Folder  : index.html
+Description / Output      : Demonstrates the Client-Server model and HTTP request/response lifecycle with a comparison table and a simulated Chrome DevTools Network Inspector panel showing GET request headers and 200 OK status.

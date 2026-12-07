@@ -52,6 +52,21 @@
       border-radius: 999px;
       font-size: 0.85rem;
     }
+    .pdf-cta {
+      display: inline-block;
+      margin-top: 1.15rem;
+      background: #ffffff;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      padding: 0.55rem 1.15rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    .pdf-cta:hover {
+      background: #fef2f2;
+    }
     main {
       max-width: 1120px;
       margin: 2rem auto;
@@ -94,20 +109,34 @@
       font-size: 0.92rem;
       color: var(--slate);
     }
-    .card a {
+    .actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+    .actions a {
+      flex: 1;
       display: inline-block;
       text-decoration: none;
       background: var(--dark);
       color: #ffffff;
       font-weight: 600;
       font-size: 0.85rem;
-      padding: 0.5rem 0.9rem;
+      padding: 0.5rem 0.75rem;
       border-radius: 6px;
       text-align: center;
       transition: background 0.2s ease;
     }
-    .card a:hover {
+    .actions a:hover {
       background: var(--primary);
+    }
+    .actions a.secondary {
+      flex: 0 0 auto;
+      background: #f1f5f9;
+      color: var(--dark);
+      border: 1px solid var(--border);
+    }
+    .actions a.secondary:hover {
+      background: #e2e8f0;
     }
     footer {
       text-align: center;
@@ -126,10 +155,11 @@
     <div class="meta-pills">
       <span class="pill">Student: Yuvraj Chhabra</span>
       <span class="pill">Roll No.: 2610990741</span>
-      <span class="pill">Group: G-13</span>
+      <span class="pill">Group: G13</span>
       <span class="pill">Faculty: Dr. Aman Kumar</span>
       <span class="pill">Chitkara University, Punjab</span>
     </div>
+    <a class="pdf-cta" href="IWT_Practical_File/IWT_Practical_File_Complete.pdf">Download Complete Practical File (PDF)</a>
   </header>
 
   <main>
@@ -139,168 +169,240 @@
           <span class="exp-badge">Experiment 01</span>
           <p>Client-Server Architecture &amp; HTTP Request/Response observation using Browser DevTools.</p>
         </div>
-        <a href="Experiment-01/index.html">Open Experiment 01</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_01_Client_Server_and_HTTP_DevTools/index.html">Open Experiment 01</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_01_Client_Server_and_HTTP_DevTools/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 02</span>
           <p>Personal profile HTML5 webpage demonstrating structure, headings, formatting, comments, and hyperlinks.</p>
         </div>
-        <a href="Experiment-02/index.html">Open Experiment 02</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_02_Personal_Profile_HTML5_Basics/index.html">Open Experiment 02</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_02_Personal_Profile_HTML5_Basics/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 03</span>
           <p>Department webpage built with semantic HTML5 elements (&lt;header&gt;, &lt;nav&gt;, &lt;section&gt;, &lt;article&gt;, &lt;aside&gt;, &lt;footer&gt;).</p>
         </div>
-        <a href="Experiment-03/index.html">Open Experiment 03</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_03_Semantic_HTML5_Department_Page/index.html">Open Experiment 03</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_03_Semantic_HTML5_Department_Page/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 04</span>
           <p>Course information webpage featuring ordered, unordered, and nested lists, tables, and navigation links.</p>
         </div>
-        <a href="Experiment-04/index.html">Open Experiment 04</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_04_Course_Information_Lists_and_Tables/index.html">Open Experiment 04</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_04_Course_Information_Lists_and_Tables/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 05</span>
           <p>College event multimedia webpage incorporating images, HTML5 audio, and video elements.</p>
         </div>
-        <a href="Experiment-05/index.html">Open Experiment 05</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_05_College_Event_Multimedia/index.html">Open Experiment 05</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_05_College_Event_Multimedia/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 06</span>
           <p>Online student registration form with text, password, radio, checkbox, select, textarea, and button controls.</p>
         </div>
-        <a href="Experiment-06/index.html">Open Experiment 06</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_06_Student_Registration_Form/index.html">Open Experiment 06</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_06_Student_Registration_Form/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 07</span>
           <p>Student registration form enhanced with HTML5 constraint validation (required, pattern, min, max, email).</p>
         </div>
-        <a href="Experiment-07/index.html">Open Experiment 07</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_07_HTML5_Form_Validation/index.html">Open Experiment 07</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_07_HTML5_Form_Validation/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 08</span>
           <p>Online college course webpage using SEO meta tags, favicon, semantic elements, and heading hierarchy.</p>
         </div>
-        <a href="Experiment-08/index.html">Open Experiment 08</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_08_SEO_Meta_Tags_and_Course_Page/index.html">Open Experiment 08</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_08_SEO_Meta_Tags_and_Course_Page/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 09</span>
           <p>Student portal webpage applying UI/UX principles with organized navigation, cards, forms, and alerts.</p>
         </div>
-        <a href="Experiment-09/index.html">Open Experiment 09</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_09_Student_Portal_UI_UX_Design/index.html">Open Experiment 09</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_09_Student_Portal_UI_UX_Design/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 10</span>
           <p>WCAG-compliant accessible student portal with skip links, alt text, fieldsets, accesskeys, and ARIA roles.</p>
         </div>
-        <a href="Experiment-10/index.html">Open Experiment 10</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_10_Accessible_Student_Portal_WCAG/index.html">Open Experiment 10</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_10_Accessible_Student_Portal_WCAG/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 11</span>
           <p>Inline, internal, and external CSS3 styling methods demonstrating selectors, units, and typography.</p>
         </div>
-        <a href="Experiment-11/index.html">Open Experiment 11</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_11_CSS3_Inline_Internal_External/index.html">Open Experiment 11</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_11_CSS3_Inline_Internal_External/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 12</span>
           <p>Student profile webpage demonstrating element, class, ID, attribute, and combined selectors with specificity.</p>
         </div>
-        <a href="Experiment-12/index.html">Open Experiment 12</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_12_CSS_Selectors_Specificity_Inheritance/index.html">Open Experiment 12</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_12_CSS_Selectors_Specificity_Inheritance/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 13</span>
           <p>Product and service card layout showcasing margins, padding, borders, and box-sizing: border-box.</p>
         </div>
-        <a href="Experiment-13/index.html">Open Experiment 13</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_13_CSS_Box_Model_Product_Cards/index.html">Open Experiment 13</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_13_CSS_Box_Model_Product_Cards/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 14</span>
           <p>Responsive Square One campus cafe menu built with CSS Flexbox alignment, wrapping, and spacing.</p>
         </div>
-        <a href="Experiment-14/index.html">Open Experiment 14</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_14_Responsive_Flexbox_Food_Menu/index.html">Open Experiment 14</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_14_Responsive_Flexbox_Food_Menu/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 15</span>
           <p>Responsive news portal adapting across mobile, tablet, and desktop via vw/vh, rem, and media queries.</p>
         </div>
-        <a href="Experiment-15/index.html">Open Experiment 15</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_15_Responsive_News_Portal_Media_Queries/index.html">Open Experiment 15</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_15_Responsive_News_Portal_Media_Queries/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 16</span>
           <p>University circulars page using CSS pseudo-classes (:hover, :focus, :nth-child) and pseudo-elements (::before, ::after).</p>
         </div>
-        <a href="Experiment-16/index.html">Open Experiment 16</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_16_CSS_Pseudo_Classes_and_Elements/index.html">Open Experiment 16</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_16_CSS_Pseudo_Classes_and_Elements/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 17</span>
           <p>Interactive UI showcase applying CSS3 transforms (scale, rotate, translate), transitions, and @keyframes.</p>
         </div>
-        <a href="Experiment-17/index.html">Open Experiment 17</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_17_CSS3_Transforms_Transitions_Animations/index.html">Open Experiment 17</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_17_CSS3_Transforms_Transitions_Animations/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 18</span>
           <p>Responsive webpage layout built with Bootstrap 5 12-column Grid System and utility classes.</p>
         </div>
-        <a href="Experiment-18/index.html">Open Experiment 18</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_18_Bootstrap_Grid_System_and_Utilities/index.html">Open Experiment 18</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_18_Bootstrap_Grid_System_and_Utilities/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 19</span>
           <p>Chitkara U-Portal interface with Bootstrap responsive navbar, cards, forms, buttons, and grid layout.</p>
         </div>
-        <a href="Experiment-19/index.html">Open Experiment 19</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_19_Bootstrap_Student_Portal_Interface/index.html">Open Experiment 19</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_19_Bootstrap_Student_Portal_Interface/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 20</span>
           <p>Browser DevTools debugging and W3C HTML5/CSS3 validation audit report and fixed webpage.</p>
         </div>
-        <a href="Experiment-20/index.html">Open Experiment 20</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_20_DevTools_Debugging_and_W3C_Validation/index.html">Open Experiment 20</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_20_DevTools_Debugging_and_W3C_Validation/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 21</span>
           <p>Cross-browser compatibility testing and asset/CSS/media performance optimization summary.</p>
         </div>
-        <a href="Experiment-21/index.html">Open Experiment 21</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_21_Cross_Browser_Testing_and_Optimization/index.html">Open Experiment 21</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_21_Cross_Browser_Testing_and_Optimization/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 22</span>
           <p>Static website deployment workflow and HTTPS configuration using Git and GitHub Pages.</p>
         </div>
-        <a href="Experiment-22/index.html">Open Experiment 22</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_22_GitHub_Pages_Static_Deployment/index.html">Open Experiment 22</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_22_GitHub_Pages_Static_Deployment/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 23</span>
           <p>Post-deployment production maintenance log covering content updates, broken link audits, and Lighthouse checks.</p>
         </div>
-        <a href="Experiment-23/index.html">Open Experiment 23</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_23_Website_Maintenance_and_Audit/index.html">Open Experiment 23</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_23_Website_Maintenance_and_Audit/details.txt">Details</a>
+        </div>
       </article>
       <article class="card">
         <div>
           <span class="exp-badge">Experiment 24</span>
           <p>Mini Project: Chitkara CSE Innovation &amp; Event Hub integrating HTML5, CSS3, Bootstrap 5, and accessibility.</p>
         </div>
-        <a href="Experiment-24/index.html">Open Experiment 24</a>
+        <div class="actions">
+          <a href="IWT_Practical_File/Exp_24_Complete_Responsive_Mini_Project/index.html">Open Experiment 24</a>
+          <a class="secondary" href="IWT_Practical_File/Exp_24_Complete_Responsive_Mini_Project/details.txt">Details</a>
+        </div>
       </article>
     </section>
   </main>

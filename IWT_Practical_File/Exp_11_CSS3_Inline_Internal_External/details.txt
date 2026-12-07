@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 11 - Inline, Internal & External CSS3 Styling Showcase
+Aim / Objective           : Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units (px, em, rem, %), typography, and basic text styling.
+Technologies / Tools Used : HTML5, CSS3 (Inline style attribute, Internal <style>, External styles.css, rem/em/px units, Typography)
+Source File(s) in Folder  : index.html, styles.css
+Description / Output      : Demonstrates CSS cascade and specificity across external stylesheet (styles.css), internal style block, and inline style overrides along with Georgia serif typography, letter spacing, and text decoration.

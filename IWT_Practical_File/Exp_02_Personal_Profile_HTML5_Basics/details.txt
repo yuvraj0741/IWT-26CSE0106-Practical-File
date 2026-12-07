@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 02 - Personal Profile Webpage using HTML5 Basics
+Aim / Objective           : Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+Technologies / Tools Used : HTML5 (Headings, Paragraphs, Text Formatting, Comments, Hyperlinks)
+Source File(s) in Folder  : index.html
+Description / Output      : Renders a personal portfolio page for Yuvraj Chhabra demonstrating DOCTYPE, semantic headings (h1-h4), strong/em/mark/small formatting, HTML comments, external link, mailto link, and internal anchor navigation.

@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 03 - Department Webpage using Semantic HTML5 Elements
+Aim / Objective           : Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+Technologies / Tools Used : HTML5 Semantic Elements (<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>), CSS3 Flexbox
+Source File(s) in Folder  : index.html
+Description / Output      : Displays a Computer Science & Engineering department portal structured with semantic HTML5 landmarks, academic highlight articles, and a styled notices sidebar alongside a footer.

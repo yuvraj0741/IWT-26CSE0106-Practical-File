@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 04 - Course Information Webpage with Lists, Tables & Links
+Aim / Objective           : Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+Technologies / Tools Used : HTML5 (Ordered Lists, Unordered & Nested Lists, Tables, Navigation Links), CSS3
+Source File(s) in Folder  : index.html
+Description / Output      : Presents the 26CSE0106 course syllabus using an ordered list for objectives, nested unordered lists for syllabus units, a structured assessment scheme table, and internal/external navigation links.

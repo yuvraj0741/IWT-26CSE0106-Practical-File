@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 06 - Online Student Registration Portal Form
+Aim / Objective           : Create an HTML5 online student registration form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+Technologies / Tools Used : HTML5 Forms (<form>, <input>, <select>, <textarea>, <button>, <label>), CSS3
+Source File(s) in Folder  : index.html
+Description / Output      : Builds a student registration form containing text inputs, password field, gender radio buttons, branch dropdown select, technical club checkboxes, address textarea, and submit/reset buttons.

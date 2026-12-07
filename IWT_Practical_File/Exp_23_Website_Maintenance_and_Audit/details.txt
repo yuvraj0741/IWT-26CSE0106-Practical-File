@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 23 - Post-Deployment Website Maintenance & Audit Report
+Aim / Objective           : Perform post-deployment website maintenance by updating webpage content, fixing broken links, re-validating HTML5/CSS3, and verifying accessibility and responsiveness across screen sizes.
+Technologies / Tools Used : HTML5, CSS3, W3C Nu Html Checker, Google Lighthouse, Accessibility & Link Auditing
+Source File(s) in Folder  : index.html
+Description / Output      : Documents a production maintenance log covering content updates, dead-link remediation, zero-error W3C validation, contrast ratio verification, and multi-viewport Lighthouse checks.

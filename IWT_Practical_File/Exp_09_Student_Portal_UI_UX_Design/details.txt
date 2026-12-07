@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 09 - Student Portal Webpage with UI/UX Principles
+Aim / Objective           : Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages applying basic UI/UX principles.
+Technologies / Tools Used : HTML5, CSS3 (Flexbox, Box Sizing, Cards, Alert Banners, Form Controls)
+Source File(s) in Folder  : index.html
+Description / Output      : Creates a two-column Chitkara Student Portal layout with a top navigation bar, academic summary card with green status alert, Admit Card action button, and quick mentor query form.

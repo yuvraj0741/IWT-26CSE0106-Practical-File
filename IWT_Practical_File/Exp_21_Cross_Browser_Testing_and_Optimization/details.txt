@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 21 - Cross-Browser Testing & Web Performance Optimization
+Aim / Objective           : Test a responsive college event webpage across browsers and screen sizes, resolve cross-browser compatibility issues, and optimize images, CSS, and media assets for faster loading performance.
+Technologies / Tools Used : HTML5 (<link rel='preload'>, loading='eager'/'lazy', decoding='async'), CSS3 Vendor Prefixes
+Source File(s) in Folder  : event_banner.png, index.html
+Description / Output      : Demonstrates optimized hero banner loading and summarizes cross-browser parity fixes and size reductions across images, critical CSS bundling, and lazy video preloading.

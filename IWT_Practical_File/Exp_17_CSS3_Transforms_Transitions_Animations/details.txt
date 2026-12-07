@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 17 - CSS3 Transforms, Transitions & Keyframe Animations
+Aim / Objective           : Develop a website applying CSS transforms (scale, rotate, translate), transitions, and @keyframes animations to images, buttons, cards, and interface elements.
+Technologies / Tools Used : HTML5, CSS3 (@keyframes, animation, transition, transform: translateY/scale/rotate)
+Source File(s) in Folder  : campus_hero.png, index.html, product_laptop.png
+Description / Output      : Demonstrates a continuously pulsing @keyframes badge, cards that lift and scale on hover, smooth image rotation transitions, and interactive hover-animated CTA buttons on a dark theme.

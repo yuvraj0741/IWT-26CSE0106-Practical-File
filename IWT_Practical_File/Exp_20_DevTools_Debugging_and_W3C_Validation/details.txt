@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 20 - DevTools Debugging & W3C Validation Report
+Aim / Objective           : Identify and fix layout alignment bugs, broken hyperlinks, and HTML5/CSS3 syntax errors using Browser Developer Tools and W3C validation rules.
+Technologies / Tools Used : HTML5, CSS3, Chrome DevTools, W3C HTML5 & CSS3 Validator
+Source File(s) in Folder  : index.html
+Description / Output      : Presents a clean, validated Chitkara University header and audit table documenting fixes for flex alignment issues, broken hyperlinks, CSS syntax errors, and unclosed HTML tags.

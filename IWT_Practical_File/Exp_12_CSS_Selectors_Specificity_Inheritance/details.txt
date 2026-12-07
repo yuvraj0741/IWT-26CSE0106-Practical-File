@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 12 - CSS Selectors, Specificity & Inheritance
+Aim / Objective           : Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with CSS specificity and inheritance.
+Technologies / Tools Used : HTML5, CSS3 (Element, Class, ID, Attribute, Child & Descendant Selectors, Specificity)
+Source File(s) in Folder  : index.html
+Description / Output      : Illustrates CSS inheritance from body and specificity precedence across element (0,0,1), class (0,1,0), ID (1,0,0), attribute (a[target='_blank']), and combinator selectors on a student profile page.

@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 19 - Student Portal Interface using Bootstrap 5 Components
+Aim / Objective           : Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+Technologies / Tools Used : HTML5, Bootstrap 5.3.3 CDN (Navbar, Cards, Forms, Form-Select, Buttons, Grid)
+Source File(s) in Folder  : index.html
+Description / Output      : Constructs the Chitkara U-Portal UI with a responsive collapsible red navbar, an enrolled subjects card with action buttons, and a lab viva slot booking form inside a 2-column grid.

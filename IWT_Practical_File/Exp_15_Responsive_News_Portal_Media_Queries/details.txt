@@ -1,0 +1,5 @@
+Experiment Number & Title : Experiment 15 - Responsive News Portal using Media Queries & Viewport Units
+Aim / Objective           : Create a responsive news portal webpage that adapts across mobile phones, tablets, and desktops using viewport units (vw, vh), relative units (rem, %), breakpoints, and CSS media queries.
+Technologies / Tools Used : HTML5, CSS3 Media Queries (@media max-width 900px & 600px), Viewport Units (vw, vh), Relative Units (rem)
+Source File(s) in Folder  : index.html, news_hero.png
+Description / Output      : Creates a responsive news portal ('The Daily Tech Chronicle') that reflows from a desktop two-column layout to stacked tablet and compact mobile layouts using media queries and fluid units.
