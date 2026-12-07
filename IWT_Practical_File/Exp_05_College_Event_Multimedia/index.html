@@ -2,11 +2,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>TechFest 2026 - College Event Multimedia Page</title>
   <style>
     body { font-family: Arial, sans-serif; margin: 22px; background: #f8fafc; color: #0f172a; }
     .container { max-width: 920px; margin: auto; background: #fff; padding: 20px; border: 1px solid #cbd5e1; }
     figure { margin: 0 0 16px 0; text-align: center; }
+    figure img { max-width: 100%; height: auto; }
     figcaption { font-size: 13px; color: #475569; margin-top: 6px; }
     .media-grid { display: flex; gap: 20px; align-items: flex-start; }
     .media-box { flex: 1; background: #f1f5f9; padding: 14px; border-radius: 6px; }
@@ -30,7 +32,7 @@
       </div>
       <div class="media-box">
         <h3>Event Promo Video Teaser</h3>
-        <video controls width="100%" height="180" poster="video_poster.png" preload="none">
+        <video controls style="width:100%; height:180px;" poster="video_poster.png" preload="none">
           <source src="techfest_teaser.mp4" type="video/mp4">
           Your browser does not support the HTML5 video tag.
         </video>
