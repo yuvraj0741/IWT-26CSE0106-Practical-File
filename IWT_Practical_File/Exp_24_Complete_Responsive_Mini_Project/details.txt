@@ -1,5 +1,5 @@
 Experiment Number & Title : Experiment 24 - Chitkara CSE Innovation & Event Hub (Mini Project)
 Aim / Objective           : Develop and deploy a complete responsive website ('Chitkara CSE Innovation & Event Hub') integrating semantic HTML5, custom CSS3, Bootstrap 5, accessibility, performance optimization, and GitHub Pages deployment as a mini project.
 Technologies / Tools Used : HTML5, Custom CSS3 (Gradients, Hover Transitions), Bootstrap 5.3.3 Grid, Navbar, Cards & Badges
-Source File(s) in Folder  : index.html
+Source File(s) in Folder  : Exp24_Live_Website_Screenshot.pdf, index.html
 Description / Output      : Integrates semantic HTML5, custom CSS3 hover effects, Bootstrap 5 responsive grid cards, accessibility, and deployment badges into the Chitkara CSE Student Innovation Hub mini project.
